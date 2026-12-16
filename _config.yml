@@ -1,8 +1,8 @@
 title: Schwarzent Blog
 description: How company YouTube channels get planned, made and grown.
 author: Schwarzent
-url: "https://maarcel67.github.io"
-baseurl: "/schwarzent-blog"
+url: "https://blog.schwarzent.com"
+baseurl: ""
 theme: minima
 permalink: /:title/
 plugins:
