@@ -68,6 +68,7 @@ a:hover { color: var(--bursztyn-jasny); }
   display: inline-flex; align-items: center; gap: .4rem;
   font-weight: 720; font-size: .9375rem; text-decoration: none;
   padding: .8rem 1.25rem; border-radius: 2px; min-height: 2.75rem;
+  white-space: nowrap;
   transition: background-color .144s, color .144s;
 }
 .btn-primary { background: var(--bursztyn); color: var(--czern); }
@@ -137,8 +138,10 @@ h1 { font-size: var(--t-h1); font-weight: 790; letter-spacing: -.02em; margin: 0
 
 @media (max-width: 760px) {
   .site-nav { display: none; }
+  .header-row { gap: 1rem; }
   .header-row .btn { margin-left: auto; }
-  .logo { width: 8rem; }
+  .logo { width: 7.5rem; }
+  .brand { gap: .5rem; }
   .cta { padding: 1.5rem; }
   .footer-note { margin-left: 0; width: 100%; }
 }
