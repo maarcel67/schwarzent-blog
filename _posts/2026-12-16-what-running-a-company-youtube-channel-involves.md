@@ -3,6 +3,7 @@ layout: post
 title: "What we actually do when we run a company's YouTube channel"
 description: "A month on a channel we run, step by step: topic research, a quarterly plan, scripts, voiceover, editing, Shorts and the monthly report."
 author: Schwarzent
+image: /assets/og/what-running-a-company-youtube-channel-involves.png
 ---
 
 Most companies we talk to picture YouTube work the same way: someone films a video, someone edits it, it goes up. That part exists, but it takes a small share of the month. Most of the work happens before anyone records a word.
@@ -46,5 +47,3 @@ On day one we agree on a view target. If we miss it, we keep running the channel
 ## Where this process comes from
 
 We learned it on our own channels. One of them, Helios, got 1.2 million views in its first 28 days without a cent spent on ads, and our channels together have passed 641 million views. The biggest lesson from those numbers: the choice of topic decides more about a video's reach than the editing does.
-
-If you'd like to see what this looks like for your company, we can put together three video topics your buyers are searching for right now. [Book a call with Filip, our founder](https://calendar.app.google/YJCBhjUNXcWPK7PB6).

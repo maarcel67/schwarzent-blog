@@ -1,6 +1,6 @@
 # Schwarzent Blog
 
-Blog na Jekyllu z motywem minima, gotowy pod GitHub Pages.
+Blog na Jekyllu z własnym wyglądem w stylu schwarzent.com, hostowany na GitHub Pages.
 
 ## Publikacja
 1. Wypchnij repo na GitHuba.
@@ -16,8 +16,17 @@ Plik w `_posts/` o nazwie `RRRR-MM-DD-tytul-po-angielsku.md` z nagłówkiem:
 layout: post
 title: "Tytuł"
 description: "Opis do Google, do 160 znaków."
+image: /assets/og/tytul-po-angielsku.png
 ---
 ```
+
+Obrazek podglądu linku (1200x630) robi skrypt:
+
+```
+scripts/og.sh "Tytuł wpisu" tytul-po-angielsku
+```
+
+Ramka z kontaktem pod wpisem jest w `_includes/cta.html`, menu w `_includes/header.html`, kolory w `assets/css/style.css`.
 
 ## Podgląd lokalnie
 ```

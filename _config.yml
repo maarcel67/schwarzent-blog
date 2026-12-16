@@ -1,18 +1,28 @@
 title: Schwarzent Blog
 description: How company YouTube channels get planned, made and grown.
 author: Schwarzent
+lang: en
 url: "https://blog.schwarzent.com"
 baseurl: ""
-theme: minima
 permalink: /:title/
+logo: /assets/img/apple-touch-icon.png
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
   - jekyll-sitemap
-minima:
-  social_links:
-    youtube: schwarzentus
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/og/default.png
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
 exclude:
   - README.md
   - Gemfile
   - Gemfile.lock
+  - vendor
+  - scripts
